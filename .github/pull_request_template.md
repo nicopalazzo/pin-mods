@@ -12,7 +12,15 @@
 - [ ] Nothing stored outside the session or a local file the user can delete
 - [ ] No secrets, tokens or real conversations in the diff
 
-## How I tested
+## Definition of done
 
-- [ ] `scripts/check.sh` passes
-- [ ] Tried it in a live Claude Code session (surface and version):
+- [ ] Bug fix: a test that failed before the fix and passes now (name it):
+- [ ] The mod's version bumped and a CHANGELOG line in this PR
+- [ ] A line in `DECISIONS.md` if a choice was made
+- [ ] `python3 scripts/check_repo.py` and `scripts/check.sh` pass
+- [ ] Seen in a live Claude Code session (surface, version, screenshot), or write "not seen" and why:
+- [ ] Approval quoted in the owner's own words:
+
+## After the merge
+
+- [ ] Tag the release
