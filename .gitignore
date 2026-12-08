@@ -12,3 +12,7 @@ node_modules/
 # Secrets: never commit these
 .env
 .env.*
+
+# Private working notes: kept on the owner's machine, never published
+STATUS.md
+docs/handover-*.md
